@@ -413,8 +413,7 @@ def main():
     try:
         bundle = load_bundle(BUNDLE_PATH)
     except Exception as exc:
-        st.error(str(exc))
-        st.info("Run the notebook Phase 10 cell, then refresh this app.")
+        st.exception(exc)
         return
 
     model = bundle.get("model")
